@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>キャンセルポリシー | SMART GOLF</title>
+    <style>
+        :root {
+            --primary-color: #002360; /* ネイビー */
+            --accent-color: #e60012;  /* 警告赤 */
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            padding: 20px 15px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            border-bottom: 3px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .intro-text {
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .important-note {
+            background-color: #fff1f1;
+            border: 1px solid var(--accent-color);
+            padding: 12px;
+            border-radius: 8px;
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+        }
+
+        /* セクションカード */
+        .policy-card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        .card-header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .card-body {
+            padding: 15px;
+        }
+
+        .card-title {
+            font-weight: bold;
+            text-align: center;
+            display: block;
+            margin-bottom: 10px;
+            font-size: 1rem;
+            text-decoration: underline;
+        }
+
+        /* 手順リスト */
+        ol {
+            padding-left: 20px;
+            margin: 10px 0;
+            font-size: 0.9rem;
+        }
+
+        /* 警告テキスト */
+        .penalty-text {
+            color: var(--accent-color);
+            font-size: 0.85rem;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* 特殊プランセクション */
+        .special-section {
+            margin-top: 30px;
+        }
+
+        .special-title {
+            background-color: #eee;
+            padding: 8px;
+            font-weight: bold;
+            border-left: 5px solid var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .plan-item {
+            margin-bottom: 15px;
+            padding: 0 5px;
+        }
+
+        .plan-name {
+            font-weight: bold;
+            color: var(--primary-color);
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #888;
+            margin-top: 30px;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>キャンセルについて</h1>
+        <p class="intro-text">すべての会員様に1コマでも多くご利用いただけるよう、ご都合が合わなくなった際は必ず<b>予約キャンセル</b>をお願いいたします。</p>
+        <div class="important-note">
+            ⚠️ ご予約の日時変更・キャンセルは、ご予約時間の”2時間前まで”にお願いいたします。
+        </div>
+    </header>
+
+    <div class="policy-card">
+        <div class="card-header">通常キャンセル</div>
+        <div class="card-body">
+            <span class="card-title">ご予約時間の2時間前まで</span>
+            <p style="font-size: 0.9rem;">アプリからのキャンセルが可能です。</p>
+            <ol>
+                <li>【かんたん予約】アプリ内画面下の「現在の予約」をタップ</li>
+                <li>キャンセルする予約をタップ</li>
+                <li>[キャンセルする] をタップして完了</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="policy-card">
+        <div class="card-header">直前キャンセル</div>
+        <div class="card-body">
+            <span class="card-title">2時間前 〜 直前まで</span>
+            <p style="font-size: 0.9rem;">申請フォームよりご申請ください。</p>
+            <div class="penalty-text">
+                ※理由のない直前キャンセルは、3回/3ヶ月で7日間予約不可となります。<br>
+                ※4回目以降はその都度7日間予約不可となります。
+            </div>
+        </div>
+    </div>
+
+    <div class="policy-card">
+        <div class="card-header">無断キャンセル</div>
+        <div class="card-body">
+            <span class="card-title">連絡なくご利用がなかった場合</span>
+            <div class="penalty-text">
+                ※2回/3ヶ月で7日間予約不可となります。<br>
+                ※3回目以降はその都度7日間予約不可となります。
+            </div>
+        </div>
+    </div>
+
+    <div class="special-section">
+        <div class="special-title">特殊プラン・レッスンの規定</div>
+        
+        <div class="plan-item">
+            <span class="plan-name">■ ライトプラン</span>
+            <p style="font-size: 0.9rem; margin: 5px 0;">24時間前以降はキャンセルできません。</p>
+        </div>
+
+        <div class="plan-item">
+            <span class="plan-name">■ レッスンについて</span>
+            <ul style="font-size: 0.9rem; margin: 5px 0; padding-left: 20px;">
+                <li>48時間前まで：キャンセル料なし</li>
+                <li>コーチ都合等でやむを得ない場合：コーチまたはカスタマーサポートより振替のご案内をいたします。</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        &copy; SMART GOLF All Rights Reserved.
+    </footer>
+</div>
+
+</body>
+</html>
